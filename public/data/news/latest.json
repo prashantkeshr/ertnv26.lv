@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-11-28",
-  "retrievedAt": "2026-11-28T13:21:46.861Z",
+  "retrievedOn": "2026-11-29",
+  "retrievedAt": "2026-11-29T13:38:14.353Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "sourceId": "ec-trade-news",
@@ -39,6 +39,18 @@
     }
   ],
   "items": [
+    {
+      "id": "f447e76c1484",
+      "headline": "Building Regional Economic Resilience by Strengthening ASEAN’s Global Value Chains",
+      "summary": "",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440242",
+      "categories": [
+        "international-trade"
+      ]
+    },
     {
       "id": "b8a228c3bde5",
       "headline": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts",
