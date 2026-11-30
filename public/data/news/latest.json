@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-11-29",
-  "retrievedAt": "2026-11-29T13:38:14.353Z",
+  "retrievedOn": "2026-11-30",
+  "retrievedAt": "2026-11-30T15:52:56.511Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 8
+      "items": 6
     },
     {
       "sourceId": "ec-trade-news",
@@ -40,113 +40,87 @@
   ],
   "items": [
     {
-      "id": "f447e76c1484",
-      "headline": "Building Regional Economic Resilience by Strengthening ASEAN’s Global Value Chains",
-      "summary": "",
+      "id": "c71c5bbed868",
+      "headline": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
+      "summary": "European Commission Speech Brussels, 30 Nov 2026 Good afternoon. Today's agenda was indeed packed, so let me focus on the main things. Beginning with EU-U.S. trade relations, where our efforts to restore stabi...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-11-30",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "11c0d7650ae1",
+      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
+      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 22 November…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
       "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440242",
+      "url": "https://www.intracen.org/node/440258",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "b8a228c3bde5",
-      "headline": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts",
-      "summary": "",
+      "id": "2720726e607a",
+      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
+      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 23 August 2027…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440225",
-      "categories": [
-        "technology"
-      ]
-    },
-    {
-      "id": "11f8f0b6fd62",
-      "headline": "CII wins global award for outstanding leadership in MSME development",
-      "summary": "",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440232",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440257",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "152e0a01ac75",
-      "headline": "November 25: “Orange Evening” at the UN in Geneva for Women – News from Embassies",
-      "summary": "",
+      "id": "6559d4d71534",
+      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
+      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 24 May 2027 - 7…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440228",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440256",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "6fe2b131d185",
-      "headline": "OPINION I Why attendance matters",
-      "summary": "",
+      "id": "46b1257393dc",
+      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
+      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 15 March 2027…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440227",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440255",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "a32168338f48",
-      "headline": "Report: The Evolving Role of Chinese Imports in Sri Lanka's Economy",
-      "summary": "",
+      "id": "e2d10a0774bb",
+      "headline": "Organizing and Implementing Inward and Outward Investment Promotion Missions",
+      "summary": "This course, aimed at professionals working in Investment Promotion Agencies (IPAs), is designed to teach the fundamentals of preparing for and delivering both inward and outward investment promotion missions. 22 November 2027 - 6…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440231",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440254",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "51fae4440ac1",
-      "headline": "Ugandan female creatives called to embrace criticism, build networks to succeed",
-      "summary": "",
+      "id": "fb9b065a3ef5",
+      "headline": "ورشة عمل حول كيفية التصدير بموجب اتفاقية التجارة الحرة القارية الإفريقية في مصر",
+      "summary": "28 November 2026 - 4 December 2026 Training Register button Register Sector How to Export with the AfCFTA Online Training Platform",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440229",
+      "publishedOn": "2026-11-29",
+      "url": "https://www.intracen.org/node/440263",
       "categories": [
         "international-trade"
-      ]
-    },
-    {
-      "id": "bfe2a930155d",
-      "headline": "美國財經媒體CNBC報導，德意志銀行分析國際貿易中心（International Trade Centre）數據指出，AI熱潮帶動半導體全球出口總值首度超越石油與天然氣。",
-      "summary": "",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-28",
-      "url": "https://www.intracen.org/node/440226",
-      "categories": [
-        "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "d05dd471257a",
-      "headline": "Daily News 26/ 11/ 2026",
-      "summary": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-11-26",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-      "categories": [
-        "agreements",
-        "supply-chains"
       ]
     },
     {
@@ -161,6 +135,18 @@
         "maritime-shipping",
         "sustainability",
         "international-trade"
+      ]
+    },
+    {
+      "id": "37765edadbf7",
+      "headline": "Members consider pragmatic approaches to talks on special and differential treatment",
+      "summary": "Following decisions taken earlier this year at the 14th Ministerial Conference (MC14) and by the General Council on special and different treatment (S&DT), WTO members met on 26 November 2026 to consider practical approaches to two…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-26",
+      "url": "https://www.wto.org/english/news_e/news26_e/devel_26nov26_567_e.htm",
+      "categories": [
+        "agreements"
       ]
     },
     {
@@ -298,18 +284,6 @@
       "url": "https://www.wto.org/english/news_e/news26_e/ita_19nov26_560_e.htm",
       "categories": [
         "agreements",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "50cb47f7648c",
-      "headline": "Spotlight on trade fundamentals at annual WTO student event",
-      "summary": "Over 200 students joined policymakers, executives and thought leaders on 18 November at the WTO to discuss trade fundamentals at the WTO's annual student-only event on trade, titled WTO 101: Trade Rules!. Now in its third year, the event…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-19",
-      "url": "https://www.wto.org/english/news_e/news26_e/stud_19nov26_558_e.htm",
-      "categories": [
         "international-trade"
       ]
     },
