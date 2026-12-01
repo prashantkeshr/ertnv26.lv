@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-11-30",
-  "retrievedAt": "2026-11-30T15:52:56.511Z",
+  "retrievedOn": "2026-12-01",
+  "retrievedAt": "2026-12-01T22:55:28.713Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 6
+      "items": 3
     },
     {
       "sourceId": "ec-trade-news",
@@ -40,73 +40,87 @@
   ],
   "items": [
     {
-      "id": "c71c5bbed868",
-      "headline": "Remarks by Commissioner Šefčovič at the press conference following the Foreign Affairs Council (Trade)",
-      "summary": "European Commission Speech Brussels, 30 Nov 2026 Good afternoon. Today's agenda was indeed packed, so let me focus on the main things. Beginning with EU-U.S. trade relations, where our efforts to restore stabi...",
+      "id": "770d4b3f9876",
+      "headline": "DSI announces membership in advisory boards formed to address interoperability challenges",
+      "summary": "The ICC Digital Standards Initiative (DSI) has named the members of its industry, standards and technology advisory boards, established to address the growing fragmentation in digital trade and to deliver interoperability at scale more…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-01",
+      "url": "https://iccwbo.org/news-publications/news/icc-dsi-announces-membership-across-advisory-boards-formed-to-address-interoperability-challenges/",
+      "categories": [
+        "technology",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "ce85be101625",
+      "headline": "How fashion is helping Kenyan women gain financial independence, fight gender-based violence",
+      "summary": "",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-01",
+      "url": "https://www.intracen.org/node/440287",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "8c2214dd3352",
+      "headline": "Readout of the meeting between Commissioner Šefčovič and Foreign Minister Quirno",
+      "summary": "European Commission Statement Buenos Aires, 01 Dec 2026 EU-Argentina: Commissioner Šefčovič and Foreign Minister Quirno reaffirm strong economic partnership and cooperation on sustainable trade - readout On the marg...",
       "publisherName": "European Commission",
       "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-01",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643",
+      "categories": [
+        "sustainability",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "72ebff5fa936",
+      "headline": "ASEAN WomenBizPH ITC 2026 MAKING TRADE WORK IN ASEAN",
+      "summary": "oidc_itc_9b525… Source youtube.com Url https://www.youtube.com/watch?v=9rdBQ3yiIyU",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
       "publishedOn": "2026-11-30",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2633",
+      "url": "https://www.intracen.org/node/440274",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "11c0d7650ae1",
-      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
-      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 22 November…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440258",
+      "id": "9ecbec5b0f4e",
+      "headline": "Director-General urges members to turn engagement into results ahead of next Ministerial",
+      "summary": "WTO Director-General Ngozi Okonjo-Iweala called on members to use 2027 to restore momentum to WTO negotiations and put the organization on a credible path towards outcomes at the 15th Ministerial Conference (MC15) due to take place in…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
+      "categories": [
+        "agreements"
+      ]
+    },
+    {
+      "id": "8a3ff277cf13",
+      "headline": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
+      "summary": "Germany is contributing EUR 150,000 (approximately CHF 140,000) to the Standards and Trade Development Facility (STDF) in 2026, through the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH). The funding will help…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "2720726e607a",
-      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
-      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 23 August 2027…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440257",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "6559d4d71534",
-      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
-      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 24 May 2027 - 7…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440256",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "46b1257393dc",
-      "headline": "Agrotourism, Heritage Tours and Backward linkages (examples from Myanmar)",
-      "summary": "You’ve certainly heard of tourism, culture and agriculture, but have you ever heard of agritourism, backward linkages or how to guide heritage tours in a highly professional way? Take this course to sharpen your knowledge! 15 March 2027…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440255",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "e2d10a0774bb",
-      "headline": "Organizing and Implementing Inward and Outward Investment Promotion Missions",
-      "summary": "This course, aimed at professionals working in Investment Promotion Agencies (IPAs), is designed to teach the fundamentals of preparing for and delivering both inward and outward investment promotion missions. 22 November 2027 - 6…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-11-29",
-      "url": "https://www.intracen.org/node/440254",
+      "id": "e9d231bf7b50",
+      "headline": "WTO members congratulate Lao PDR on graduating from LDC status",
+      "summary": "At a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People's Democratic Republic (Lao PDR) on graduating from least developed country (LDC) status on 24…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
       "categories": [
         "international-trade"
       ]
@@ -120,6 +134,19 @@
       "publishedOn": "2026-11-29",
       "url": "https://www.intracen.org/node/440263",
       "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "2c2bdc749c47",
+      "headline": "Plastics Dialogue concludes first round of technical discussions after MC14",
+      "summary": "At a meeting on 27 November, WTO members participating in the Dialogue on Plastics Pollution and Environmentally Sustainable Plastics Trade (DPP) concluded the first round of technical discussions for 2026, following discussions on three…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-27",
+      "url": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm",
+      "categories": [
+        "sustainability",
         "international-trade"
       ]
     },
@@ -187,27 +214,15 @@
       ]
     },
     {
-      "id": "9be36f88d264",
-      "headline": "Agriculture group meeting weighs trends in global food market trade",
-      "summary": "Current conditions in global agricultural commodities were the focus of a meeting of the Agricultural Market Information System (AMIS) Global Food Market Information Group, held at WTO headquarters in Geneva on 23-24 November. The AMIS…",
+      "id": "70b2475e4038",
+      "headline": "Members review trade trends for farm products, agricultural policies, and discuss food security",
+      "summary": "The WTO Committee on Agriculture met on 24-26 November to discuss matters raised regarding implementation of members' commitments and notifications submitted under their transparency obligations. Members reviewed the evolution of trade in…",
       "publisherName": "World Trade Organization",
       "sourceId": "wto-news",
-      "publishedOn": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/fsec_23nov26_562_e.htm",
+      "publishedOn": "2026-11-24",
+      "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "c0198ea29a9f",
-      "headline": "EU launches safeguard investigation into certain composite input materials",
-      "summary": "On 23 November 2026, the European Union notified the WTO’s Committee on Safeguards that it had initiated, on the same day (23 November 2026), a safeguard investigation into imports of certain composite input materials.",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm",
-      "categories": [
-        "tariffs",
+        "policy",
         "international-trade"
       ]
     },
@@ -246,44 +261,6 @@
       "publishedOn": "2026-11-20",
       "url": "https://iccwbo.org/news-publications/news/icc-calls-on-cop31-ministers-to-take-charge-at-critical-juncture/",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "3c30c501c73e",
-      "headline": "Members review customs valuation notifications, launch new work on preshipment inspection",
-      "summary": "WTO members reviewed compliance with notification obligations under the Customs Valuation Agreement at a meeting on 20 November, at which the Chair highlighted progress in new submissions, while noting persistent gaps. Members also agreed…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-20",
-      "url": "https://www.wto.org/english/news_e/news26_e/val_20nov26_564_e.htm",
-      "categories": [
-        "customs",
-        "agreements"
-      ]
-    },
-    {
-      "id": "76d6c315811e",
-      "headline": "Applications open for WIPO-WTO Executive Programme on Intellectual Property Issues",
-      "summary": "The Secretariat of the World Intellectual Property Organization (WIPO) and the Secretariat of the World Trade Organization (WTO) are now accepting applications for the WIPO-WTO Executive Programme on Intellectual Property Issues for…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-19",
-      "url": "https://www.wto.org/english/news_e/news26_e/trip_19nov26_557_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "c4e984283734",
-      "headline": "Panama submits request to join Expansion of the Information Technology Agreement",
-      "summary": "Panama has submitted a request to join the 2015 Expansion of the Information Technology Agreement (ITA II), the Chair of the Committee of Participants on the Expansion of Trade in Information Technology Products, Mr Shih-Chun Weng of…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-19",
-      "url": "https://www.wto.org/english/news_e/news26_e/ita_19nov26_560_e.htm",
-      "categories": [
-        "agreements",
         "international-trade"
       ]
     },
@@ -374,19 +351,6 @@
       "url": "https://iccwbo.org/news-publications/news/icc-wins-international-innovation-award-for-ata-digitalisation/",
       "categories": [
         "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "4d2928b4b8c2",
-      "headline": "Global trade hits US$35 trillion despite disruption and uncertainty, ICC report finds",
-      "summary": "Formerly the ICC Trade Register, the 2026 report combines 18 years of credit-risk data with new intelligence on global trade trends and the future of trade finance. The post Global trade hits US$35 trillion despite disruption and…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-04",
-      "url": "https://iccwbo.org/news-publications/news/global-trade-hits-us35-trillion-despite-disruption-and-uncertainty-icc-report-finds/",
-      "categories": [
-        "trade-finance",
         "international-trade"
       ]
     },
