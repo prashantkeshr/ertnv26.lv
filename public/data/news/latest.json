@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-03",
-  "retrievedAt": "2026-12-03T04:03:35.701Z",
+  "retrievedOn": "2026-12-04",
+  "retrievedAt": "2026-12-04T05:25:11.313Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "sourceId": "icc-news",
@@ -48,6 +48,44 @@
       "publishedOn": "2026-12-03",
       "url": "https://www.intracen.org/node/440312",
       "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "f2ccf063c00c",
+      "headline": "ICC Open Market Index 2026: Trade openness in G20 and selected economies",
+      "summary": "The ICC Open Market Index 2026 measures how open economies are to international trade and investment. The G20+ edition covers 29 economies accounting for almost 90% of global GDP, alongside adapted profiles of four African economies. The…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-03",
+      "url": "https://iccwbo.org/news-publications/report/icc-open-market-index-2026-trade-openness-in-g20-and-selected-economies/",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "5cbb07ed8f84",
+      "headline": "Joint statement following the first MERCOSUR-European Union Trade Council",
+      "summary": "European Commission Statement Montevideo, 03 Dec 2026 1. The first MERCOSUR–European Union Trade Council, established under the Interim Trade Agreement (ITA), met on 3 December 2026, in Montevideo, with the partici...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-03",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+      "categories": [
+        "agreements",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "4aeb6a730abe",
+      "headline": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+      "summary": "European Commission Speech Montevideo, 03 Dec 2026 Thank you, Minister Lubetkin – dear Mario – for your hospitality. Two years ago in Montevideo, we concluded the EU-Mercosur Partnership Agreement. It was the fi...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-03",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2694",
+      "categories": [
+        "agreements",
         "international-trade"
       ]
     },
@@ -238,6 +276,18 @@
       ]
     },
     {
+      "id": "2b8e9cc7f982",
+      "headline": "Joint symposium explores enabling ecosystems for health products manufacturing",
+      "summary": "On 25 November 2026, the World Health Organization (WHO), the World Intellectual Property Organization (WIPO) and the World Trade Organization (WTO) held the 13th Trilateral Technical Symposium titled Enabling Ecosystems for Local and…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-25",
+      "url": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
       "id": "fbc8170a8362",
       "headline": "Services domestic regulation disciplines enter into force for Kazakhstan",
       "summary": "On 25 November, Kazakhstan notified WTO members that, following conclusion of its domestic approval procedures, the disciplines on services domestic regulation had taken legal effect and had been incorporated into Kazakhstan's schedule…",
@@ -284,19 +334,6 @@
       "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
       "categories": [
         "agreements",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "38cda618235a",
-      "headline": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
-      "summary": "The number of tariff increases and other non-facilitating trade measures introduced by G20 economies rose sharply in the first half of 2026, and the stockpile of such measures reached a record level, according to the WTO's latest report…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm",
-      "categories": [
-        "tariffs",
         "international-trade"
       ]
     },
@@ -387,19 +424,6 @@
       "categories": [
         "supply-chains",
         "sustainability"
-      ]
-    },
-    {
-      "id": "043544525036",
-      "headline": "ICC wins international innovation award for ATA digitalisation",
-      "summary": "ICC’s digital ATA Carnet system (eATA) has won the Global Innovation Management Institute (GIMI) international innovation award for advancing digital trade facilitation as the global ATA Carnet system moves closer to full digitalisation…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-06",
-      "url": "https://iccwbo.org/news-publications/news/icc-wins-international-innovation-award-for-ata-digitalisation/",
-      "categories": [
-        "technology",
-        "international-trade"
       ]
     },
     {
