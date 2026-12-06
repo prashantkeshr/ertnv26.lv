@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-05",
-  "retrievedAt": "2026-12-05T13:33:06.267Z",
+  "retrievedOn": "2026-12-06",
+  "retrievedAt": "2026-12-06T13:46:26.408Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 5
+      "items": 2
     },
     {
       "sourceId": "ec-trade-news",
@@ -40,65 +40,26 @@
   ],
   "items": [
     {
-      "id": "e12e46331038",
-      "headline": "Considering Export Markets",
-      "summary": "The purpose of this course is to consider the viability of \"going international.\" It introduces the most important aspects of international markets, as well as the aspects of export readiness for small enterprises. 29 November 2027 - 13…",
+      "id": "8a1e6c3da01b",
+      "headline": "Adding Value to the Origin of Products Through Geographical Indications (GIs)",
+      "summary": "This course explores the value and benefits of establishing Geographical Indications (GIs) for local products with unique characteristics. It presents the main elements involved in GI recognition and introduces participants to the…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.intracen.org/node/440348",
+      "publishedOn": "2026-12-05",
+      "url": "https://www.intracen.org/node/440368",
       "categories": [
         "international-trade"
       ]
     },
     {
-      "id": "d11fb8e8e6d5",
-      "headline": "Considering Export Markets",
-      "summary": "The purpose of this course is to consider the viability of \"going international.\" It introduces the most important aspects of international markets, as well as the aspects of export readiness for small enterprises. 30 August 2027 - 13…",
+      "id": "c1c8d5bf5f10",
+      "headline": "Adding Value to the Origin of Products Through Geographical Indications (GIs)",
+      "summary": "This course explores the value and benefits of establishing Geographical Indications (GIs) for local products with unique characteristics. It presents the main elements involved in GI recognition and introduces participants to the…",
       "publisherName": "International Trade Centre",
       "sourceId": "itc-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.intracen.org/node/440347",
+      "publishedOn": "2026-12-05",
+      "url": "https://www.intracen.org/node/440367",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "9c43d499ad16",
-      "headline": "E-commerce and International Trade for Malaysia and the ASEAN Region",
-      "summary": "This course introduces the basics of e-commerce as it affects international trade, with a focus on Malaysia and the ASEAN region. 22 November 2027 - 6 December 2027 Training Register button Register Tags e-commerce E-commerce Malaysia…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.intracen.org/node/440355",
-      "categories": [
-        "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "5d42bf39d80d",
-      "headline": "E-commerce and International Trade for Malaysia and the ASEAN Region",
-      "summary": "This course introduces the basics of e-commerce as it affects international trade, with a focus on Malaysia and the ASEAN region. 28 June 2027 - 12 July 2027 Training Register button Register Tags e-commerce E-commerce Malaysia Malaysia…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.intracen.org/node/440354",
-      "categories": [
-        "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "3032070be2b5",
-      "headline": "E-commerce and International Trade for Malaysia and the ASEAN Region",
-      "summary": "This course introduces the basics of e-commerce as it affects international trade, with a focus on Malaysia and the ASEAN region. 15 February 2027 - 1 March 2027 Training Register button Register Tags e-commerce E-commerce Malaysia…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.intracen.org/node/440353",
-      "categories": [
-        "technology",
         "international-trade"
       ]
     },
