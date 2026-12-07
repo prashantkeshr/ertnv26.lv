@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-06",
-  "retrievedAt": "2026-12-06T13:46:26.408Z",
+  "retrievedOn": "2026-12-07",
+  "retrievedAt": "2026-12-07T15:53:05.217Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -60,6 +60,19 @@
       "publishedOn": "2026-12-05",
       "url": "https://www.intracen.org/node/440367",
       "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "91766da384bd",
+      "headline": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
+      "summary": "WTO members concluded the second review of the Trade Facilitation Agreement (TFA) at a meeting of the Committee on Trade Facilitation on 4 December 2026. Members adopted 19 recommendations aimed at improving the implementation and…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-04",
+      "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
+      "categories": [
+        "agreements",
         "international-trade"
       ]
     },
@@ -247,19 +260,6 @@
       "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm",
       "categories": [
         "policy",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "3bf6a9d72dfd",
-      "headline": "Members briefed on food export restrictions history, safeguard mechanism",
-      "summary": "The history of negotiations on export restrictions on food and a proposed special safeguard mechanism (SSM) for developing economies were the focus of meetings of the Committee on Agriculture's negotiations body on 23 November. This was…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm",
-      "categories": [
-        "agreements",
         "international-trade"
       ]
     },
