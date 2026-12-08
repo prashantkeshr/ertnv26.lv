@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-07",
-  "retrievedAt": "2026-12-07T15:53:05.217Z",
+  "retrievedOn": "2026-12-08",
+  "retrievedAt": "2026-12-08T15:44:59.124Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -39,6 +39,44 @@
     }
   ],
   "items": [
+    {
+      "id": "3cca0a508443",
+      "headline": "Trade Policy Review: European Union",
+      "summary": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-08",
+      "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
+      "categories": [
+        "policy",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "561d44e82226",
+      "headline": "Making trade defence instruments more predictable, proportionate, effective and workable for business",
+      "summary": "This ICC policy paper sets out six ways to make trade remedy procedures more predictable, proportionate and faster, without weakening trade defence measures. The post Making trade defence instruments more predictable, proportionate…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-07",
+      "url": "https://iccwbo.org/news-publications/policy-paper/making-trade-defence-instruments-more-predictable-proportionate-effective-and-workable-for-business/",
+      "categories": [
+        "policy",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "361036d06092",
+      "headline": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
+      "summary": "Director-General Ngozi Okonjo-Iweala praised the ten participants in the 2026 Young Professionals Programme (YPP) for their remarkable contribution to the work of the WTO at a ceremony held on 7 December marking the conclusion of this…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-07",
+      "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
     {
       "id": "8a1e6c3da01b",
       "headline": "Adding Value to the Origin of Products Through Geographical Indications (GIs)",
@@ -86,6 +124,18 @@
       "url": "https://iccwbo.org/news-publications/report/icc-open-market-index-2026-trade-openness-in-g20-and-selected-economies/",
       "categories": [
         "international-trade"
+      ]
+    },
+    {
+      "id": "c195c5d954ee",
+      "headline": "Members exchange experiences on fossil fuel subsidy reform, discuss future work",
+      "summary": "WTO members participating in the Fossil Fuel Subsidy Reform (FFSR) initiative met on 3 December to exchange experiences on fossil fuel subsidy reform. At the meeting, Ecuador shared its experience with fuel pricing reforms, including its…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-03",
+      "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm",
+      "categories": [
+        "policy"
       ]
     },
     {
@@ -151,6 +201,19 @@
       ]
     },
     {
+      "id": "a6270c5e60cb",
+      "headline": "Services bodies discuss digital payments, LDC participation and trade trends",
+      "summary": "At meetings held from 30 November to 4 December, the WTO Council for Trade in Services and its subsidiary bodies advanced discussions on reinvigorating the Council's work and various issues related to services trade. These included…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
+      "categories": [
+        "technology",
+        "international-trade"
+      ]
+    },
+    {
       "id": "e9d231bf7b50",
       "headline": "WTO members congratulate Lao PDR on graduating from LDC status",
       "summary": "At a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People's Democratic Republic (Lao PDR) on graduating from least developed country (LDC) status on 24…",
@@ -211,55 +274,6 @@
       "url": "https://iccwbo.org/news-publications/news/icc-convenes-asia-pacific-leaders-to-turn-trade-commitments-into-delivery/",
       "categories": [
         "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "2b8e9cc7f982",
-      "headline": "Joint symposium explores enabling ecosystems for health products manufacturing",
-      "summary": "On 25 November 2026, the World Health Organization (WHO), the World Intellectual Property Organization (WIPO) and the World Trade Organization (WTO) held the 13th Trilateral Technical Symposium titled Enabling Ecosystems for Local and…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-25",
-      "url": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "fbc8170a8362",
-      "headline": "Services domestic regulation disciplines enter into force for Kazakhstan",
-      "summary": "On 25 November, Kazakhstan notified WTO members that, following conclusion of its domestic approval procedures, the disciplines on services domestic regulation had taken legal effect and had been incorporated into Kazakhstan's schedule…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-25",
-      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_25nov26_566_e.htm",
-      "categories": [
-        "policy"
-      ]
-    },
-    {
-      "id": "d0675fde6beb",
-      "headline": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-      "summary": "At a meeting of the Dispute Settlement Body (DSB) on 24 November, members considered a request from Brazil for the establishment of a dispute panel to review additional US duties on products originating in Brazil as a result of two…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-24",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "70b2475e4038",
-      "headline": "Members review trade trends for farm products, agricultural policies, and discuss food security",
-      "summary": "The WTO Committee on Agriculture met on 24-26 November to discuss matters raised regarding implementation of members' commitments and notifications submitted under their transparency obligations. Members reviewed the evolution of trade in…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-24",
-      "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm",
-      "categories": [
-        "policy",
         "international-trade"
       ]
     },
@@ -337,19 +351,6 @@
       "url": "https://iccwbo.org/news-publications/news/icc-network-mobilsed-to-drive-cop31-ambition-on-electrification/",
       "categories": [
         "international-trade"
-      ]
-    },
-    {
-      "id": "57de77cf5a9a",
-      "headline": "Expert panel launches plan for product carbon ledgers to make carbon performance visible",
-      "summary": "Governments are starting to tax the carbon in imported products, yet there is still no common way to track it as it passes along supply chains. A new framework from an expert panel, convened by ICC and Carbon Measures, would let companies…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-09",
-      "url": "https://iccwbo.org/news-publications/news/expert-panel-launches-plan-for-product-carbon-ledgers-to-make-carbon-performance-visible/",
-      "categories": [
-        "supply-chains",
-        "sustainability"
       ]
     },
     {
