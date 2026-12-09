@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-08",
-  "retrievedAt": "2026-12-08T15:44:59.124Z",
+  "retrievedOn": "2026-12-09",
+  "retrievedAt": "2026-12-09T18:08:37.098Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 0
+      "items": 2
     },
     {
       "sourceId": "icc-news",
@@ -40,6 +40,66 @@
   ],
   "items": [
     {
+      "id": "3e6e9e992a40",
+      "headline": "Aligning transfer pricing and customs valuation",
+      "summary": "Customs valuation and transfer pricing share the same ‘arm’s length’ principle yet differing approaches by customs and tax administrations can create uncertainty, compliance costs and inconsistent outcomes for businesses. ICC calls for…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-09",
+      "url": "https://iccwbo.org/news-publications/policy-paper/aligning-transfer-pricing-and-customs-valuation/",
+      "categories": [
+        "customs"
+      ]
+    },
+    {
+      "id": "cc74f261e82d",
+      "headline": "Commerce Launches 3-Day MSME Conference -Targeting Liberianization and Inclusive Procurement",
+      "summary": "",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-09",
+      "url": "https://www.intracen.org/node/440415",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "a6cb0d744ce1",
+      "headline": "Daily News 09 / 12 / 2026",
+      "summary": "European Commission Daily news Brussels, 09 Dec 2026 EU bans exports of battery black mass to non-OECD countries From 9 December 2026, the export of battery recycling waste – known as black mass – from the Europea...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-09",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "1bce606dad10",
+      "headline": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
+      "summary": "European Commission Speech Brussels, 09 Dec 2026 The humanitarian system is under immense pressure. 300 million people need aid just to survive. That is the equivalent of two out of every three people in the E...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-09",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791",
+      "categories": [
+        "supply-chains"
+      ]
+    },
+    {
+      "id": "7a4ee0a6e222",
+      "headline": "Eco-design for Circularity in the Textile and Clothing Industry-EFI",
+      "summary": "4 January 2027 - 18 January 2027 Training Register button Register Sector Global Textile Academy",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-08",
+      "url": "https://www.intracen.org/node/440406",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
       "id": "3cca0a508443",
       "headline": "Trade Policy Review: European Union",
       "summary": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
@@ -49,6 +109,18 @@
       "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
       "categories": [
         "policy",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "8a69ba04b03d",
+      "headline": "Ceremony marks conclusion of 2026 edition for two WTO placement programmes",
+      "summary": "At a ceremony at WTO headquarters on 7 December, WTO Deputy Director-General Jean-Marie Paugam congratulated participants in the 2026 edition of two WTO placement programmes - the French Irish Mission Programme (FIMiP) and the Netherlands…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-07",
+      "url": "https://www.wto.org/english/news_e/news26_e/tech_07dec26_581_e.htm",
+      "categories": [
         "international-trade"
       ]
     },
@@ -66,6 +138,32 @@
       ]
     },
     {
+      "id": "baecc288cd66",
+      "headline": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
+      "summary": "The Informal Working Group on Micro, Small and Medium-sized Enterprises (MSMEs) on 7 December welcomed Panama, Suriname and Thailand as new participants in the initiative, bringing the total number of co-sponsors to 109. Members continued…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-07",
+      "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "f048360111cf",
+      "headline": "New online database showcases policies supporting women in digital trade",
+      "summary": "On 7 December, members of the WTO's Informal Working Group on Trade and Gender (IWG) and the Informal Working Group on Micro, Small and Medium-sized Enterprises (MSMEs) launched a new compendium bringing together policies supporting women…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-07",
+      "url": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm",
+      "categories": [
+        "technology",
+        "policy",
+        "international-trade"
+      ]
+    },
+    {
       "id": "361036d06092",
       "headline": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
       "summary": "Director-General Ngozi Okonjo-Iweala praised the ten participants in the 2026 Young Professionals Programme (YPP) for their remarkable contribution to the work of the WTO at a ceremony held on 7 December marking the conclusion of this…",
@@ -73,30 +171,6 @@
       "sourceId": "wto-news",
       "publishedOn": "2026-12-07",
       "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "8a1e6c3da01b",
-      "headline": "Adding Value to the Origin of Products Through Geographical Indications (GIs)",
-      "summary": "This course explores the value and benefits of establishing Geographical Indications (GIs) for local products with unique characteristics. It presents the main elements involved in GI recognition and introduces participants to the…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-05",
-      "url": "https://www.intracen.org/node/440368",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "c1c8d5bf5f10",
-      "headline": "Adding Value to the Origin of Products Through Geographical Indications (GIs)",
-      "summary": "This course explores the value and benefits of establishing Geographical Indications (GIs) for local products with unique characteristics. It presents the main elements involved in GI recognition and introduces participants to the…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-05",
-      "url": "https://www.intracen.org/node/440367",
       "categories": [
         "international-trade"
       ]
@@ -116,7 +190,7 @@
     },
     {
       "id": "f2ccf063c00c",
-      "headline": "ICC Open Market Index 2026: Trade openness in G20 and selected economies",
+      "headline": "ICC Open Market Index 2026: Trade openness in the G20 and selected economies",
       "summary": "The ICC Open Market Index 2026 measures how open economies are to international trade and investment. The G20+ edition covers 29 economies accounting for almost 90% of global GDP, alongside adapted profiles of four African economies. The…",
       "publisherName": "International Chamber of Commerce",
       "sourceId": "icc-news",
@@ -214,31 +288,6 @@
       ]
     },
     {
-      "id": "e9d231bf7b50",
-      "headline": "WTO members congratulate Lao PDR on graduating from LDC status",
-      "summary": "At a meeting of the Sub-Committee on Least-Developed Countries on 30 November, WTO members and development partners congratulated Lao People's Democratic Republic (Lao PDR) on graduating from least developed country (LDC) status on 24…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-30",
-      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "2c2bdc749c47",
-      "headline": "Plastics Dialogue concludes first round of technical discussions after MC14",
-      "summary": "At a meeting on 27 November, WTO members participating in the Dialogue on Plastics Pollution and Environmentally Sustainable Plastics Trade (DPP) concluded the first round of technical discussions for 2026, following discussions on three…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-27",
-      "url": "https://www.wto.org/english/news_e/news26_e/ppesp_27nov26_568_e.htm",
-      "categories": [
-        "sustainability",
-        "international-trade"
-      ]
-    },
-    {
       "id": "b3393ebcc0c2",
       "headline": "Maritime trade stagnates amid geopolitical uncertainty",
       "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
@@ -250,18 +299,6 @@
         "maritime-shipping",
         "sustainability",
         "international-trade"
-      ]
-    },
-    {
-      "id": "37765edadbf7",
-      "headline": "Members consider pragmatic approaches to talks on special and differential treatment",
-      "summary": "Following decisions taken earlier this year at the 14th Ministerial Conference (MC14) and by the General Council on special and different treatment (S&DT), WTO members met on 26 November 2026 to consider practical approaches to two…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-26",
-      "url": "https://www.wto.org/english/news_e/news26_e/devel_26nov26_567_e.htm",
-      "categories": [
-        "agreements"
       ]
     },
     {
@@ -338,18 +375,6 @@
       "categories": [
         "agreements",
         "policy",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "820a05d552db",
-      "headline": "ICC network mobilised to drive COP31 ambition on electrification",
-      "summary": "The International Chamber of Commerce has issued the following statement in support of the COP31 “35 by 35” Global Electrification Pledge ahead of today’s Electrification Ministerial. The post ICC network mobilised to drive COP31 ambition…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-10",
-      "url": "https://iccwbo.org/news-publications/news/icc-network-mobilsed-to-drive-cop31-ambition-on-electrification/",
-      "categories": [
         "international-trade"
       ]
     },
