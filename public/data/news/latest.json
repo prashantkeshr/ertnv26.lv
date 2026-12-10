@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-09",
-  "retrievedAt": "2026-12-09T18:08:37.098Z",
+  "retrievedOn": "2026-12-10",
+  "retrievedAt": "2026-12-10T19:56:48.608Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 2
+      "items": 0
     },
     {
       "sourceId": "icc-news",
@@ -35,10 +35,36 @@
       "publisherName": "United Nations News",
       "feedUrl": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
       "ok": true,
-      "items": 4
+      "items": 3
     }
   ],
   "items": [
+    {
+      "id": "3f7b044df81d",
+      "headline": "The legal status of bills of lading",
+      "summary": "Bills of lading underpin global shipping and trade finance yet they are not processed the same everywhere. Based on a survey across 30 jurisdictions, this ICC report reveals areas of legal convergence and considerations for banks…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-10",
+      "url": "https://iccwbo.org/news-publications/report/the-legal-status-of-bills-of-lading/",
+      "categories": [
+        "maritime-shipping",
+        "trade-finance",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "2d0e799a5a5b",
+      "headline": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
+      "summary": "A new web portal has been launched by the WTO Secretariat to bring together annual compilations of key WTO decisions and reports. Published under the title of Basic Instruments and Selected Documents (BISD), each publication reproduces in…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-10",
+      "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
     {
       "id": "3e6e9e992a40",
       "headline": "Aligning transfer pricing and customs valuation",
@@ -61,30 +87,6 @@
       "url": "https://www.intracen.org/node/440415",
       "categories": [
         "international-trade"
-      ]
-    },
-    {
-      "id": "a6cb0d744ce1",
-      "headline": "Daily News 09 / 12 / 2026",
-      "summary": "European Commission Daily news Brussels, 09 Dec 2026 EU bans exports of battery black mass to non-OECD countries From 9 December 2026, the export of battery recycling waste – known as black mass – from the Europea...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-09",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "1bce606dad10",
-      "headline": "Speech by Commissioner Lahbib at the Humanitarian Leadership Group on Supply Chain",
-      "summary": "European Commission Speech Brussels, 09 Dec 2026 The humanitarian system is under immense pressure. 300 million people need aid just to survive. That is the equivalent of two out of every three people in the E...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-09",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791",
-      "categories": [
-        "supply-chains"
       ]
     },
     {
@@ -251,18 +253,6 @@
       ]
     },
     {
-      "id": "9ecbec5b0f4e",
-      "headline": "Director-General urges members to turn engagement into results ahead of next Ministerial",
-      "summary": "WTO Director-General Ngozi Okonjo-Iweala called on members to use 2027 to restore momentum to WTO negotiations and put the organization on a credible path towards outcomes at the 15th Ministerial Conference (MC15) due to take place in…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-30",
-      "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm",
-      "categories": [
-        "agreements"
-      ]
-    },
-    {
       "id": "8a3ff277cf13",
       "headline": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
       "summary": "Germany is contributing EUR 150,000 (approximately CHF 140,000) to the Standards and Trade Development Facility (STDF) in 2026, through the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH). The funding will help…",
@@ -362,33 +352,6 @@
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168804",
       "categories": [
         "maritime-shipping"
-      ]
-    },
-    {
-      "id": "1c47e8eae99d",
-      "headline": "How can coalitions turn WTO stalemate into progress?",
-      "summary": "With multilateral trade negotiations at the World Trade Organization (WTO) at an impasse, plurilateral agreements offer a practical way forward. In this episode of Trading Thoughts, ICC's Head of Trade Valerie Picard invites trade policy…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-12",
-      "url": "https://iccwbo.org/news-publications/podcast/how-can-coalitions-turn-wto-stalemate-into-progress/",
-      "categories": [
-        "agreements",
-        "policy",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "0811fe2cca1d",
-      "headline": "Global trade reaches record $35 trillion despite conflicts",
-      "summary": "World trade reached a record $35 trillion in 2025 – but developing countries were held back from greater participation in the global economy because of new technological and policy barriers, the UN trade and development agency UNCTAD said…",
-      "publisherName": "United Nations News",
-      "sourceId": "un-news",
-      "publishedOn": "2026-10-09",
-      "url": "https://news.un.org/feed/view/en/story/2026/10/1168566",
-      "categories": [
-        "policy",
-        "international-trade"
       ]
     }
   ]
