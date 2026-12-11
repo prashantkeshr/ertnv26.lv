@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-10",
-  "retrievedAt": "2026-12-10T19:56:48.608Z",
+  "retrievedOn": "2026-12-11",
+  "retrievedAt": "2026-12-11T21:08:41.528Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "sourceId": "icc-news",
@@ -39,6 +39,43 @@
     }
   ],
   "items": [
+    {
+      "id": "76a21c41376b",
+      "headline": "Barometer signals resilient goods trade through the end of 2026",
+      "summary": "Global goods trade is expected to remain resilient through the fourth quarter of 2026 according to the WTO Goods Trade Barometer released on 11 December. Merchandise trade volumes should be supported by rising export orders, resurgent…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "69d0c0428ffe",
+      "headline": "Commission will add two ship recycling facilities in India to the European List",
+      "summary": "Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
+      "categories": [
+        "maritime-shipping"
+      ]
+    },
+    {
+      "id": "7daee4b6401b",
+      "headline": "Making the EU CBAM work in practice: Business priorities for the first compliance cycle",
+      "summary": "Under the EU's Carbon Border Adjustment Mechanism (CBAM), importers can pay two to four times more than their real emissions would justify, because too few accredited verifiers are in place to check the data. Drawing on business…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://iccwbo.org/news-publications/policy-paper/making-the-eu-cbam-work-in-practice-business-priorities-for-the-first-compliance-cycle/",
+      "categories": [
+        "customs",
+        "sustainability"
+      ]
+    },
     {
       "id": "3f7b044df81d",
       "headline": "The legal status of bills of lading",
@@ -253,18 +290,6 @@
       ]
     },
     {
-      "id": "8a3ff277cf13",
-      "headline": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
-      "summary": "Germany is contributing EUR 150,000 (approximately CHF 140,000) to the Standards and Trade Development Facility (STDF) in 2026, through the Federal Ministry of Agriculture, Food and Regional Identity (BMLEH). The funding will help…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-30",
-      "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
       "id": "a6270c5e60cb",
       "headline": "Services bodies discuss digital payments, LDC participation and trade trends",
       "summary": "At meetings held from 30 November to 4 December, the WTO Council for Trade in Services and its subsidiary bodies advanced discussions on reinvigorating the Council's work and various issues related to services trade. These included…",
@@ -326,19 +351,6 @@
       "url": "https://iccwbo.org/news-publications/news/icc-honours-trade-finance-contributions/",
       "categories": [
         "trade-finance",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "6169cd706d3c",
-      "headline": "ICC urges COP31 to put private investment at the centre of climate finance delivery",
-      "summary": "The International Chamber of Commerce (ICC) today called on governments at COP31 to broaden climate finance discussions beyond public funding commitments, with an actionable agenda to scale private investment in clean energy…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-13",
-      "url": "https://iccwbo.org/news-publications/news/icc-urges-cop31-to-put-private-investment-at-the-centre-of-climate-finance-delivery/",
-      "categories": [
-        "sustainability",
         "international-trade"
       ]
     },
