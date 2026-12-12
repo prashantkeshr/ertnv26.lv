@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-11",
-  "retrievedAt": "2026-12-11T21:08:41.528Z",
+  "retrievedOn": "2026-12-12",
+  "retrievedAt": "2026-12-12T19:54:24.790Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 2
+      "items": 4
     },
     {
       "sourceId": "ec-trade-news",
@@ -47,6 +47,54 @@
       "sourceId": "wto-news",
       "publishedOn": "2026-12-11",
       "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "a89407a2fc56",
+      "headline": "Commercializing Botanical Products in the European Union",
+      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.intracen.org/node/440483",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "9fb63b579906",
+      "headline": "Commercializing Botanical Products in the European Union",
+      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.intracen.org/node/440482",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "ff8e8b159392",
+      "headline": "Commercializing Botanical Products in the European Union",
+      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.intracen.org/node/440481",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "d76f3f7dcb6a",
+      "headline": "Commercializing Botanical Products in the European Union",
+      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.intracen.org/node/440480",
       "categories": [
         "international-trade"
       ]
@@ -112,30 +160,6 @@
       "url": "https://iccwbo.org/news-publications/policy-paper/aligning-transfer-pricing-and-customs-valuation/",
       "categories": [
         "customs"
-      ]
-    },
-    {
-      "id": "cc74f261e82d",
-      "headline": "Commerce Launches 3-Day MSME Conference -Targeting Liberianization and Inclusive Procurement",
-      "summary": "",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-09",
-      "url": "https://www.intracen.org/node/440415",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "7a4ee0a6e222",
-      "headline": "Eco-design for Circularity in the Textile and Clothing Industry-EFI",
-      "summary": "4 January 2027 - 18 January 2027 Training Register button Register Sector Global Textile Academy",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-08",
-      "url": "https://www.intracen.org/node/440406",
-      "categories": [
-        "international-trade"
       ]
     },
     {
