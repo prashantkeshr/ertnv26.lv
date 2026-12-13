@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-12",
-  "retrievedAt": "2026-12-12T19:54:24.790Z",
+  "retrievedOn": "2026-12-13",
+  "retrievedAt": "2026-12-13T19:19:35.599Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 4
+      "items": 6
     },
     {
       "sourceId": "ec-trade-news",
@@ -40,6 +40,78 @@
   ],
   "items": [
     {
+      "id": "bdffc935aa20",
+      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
+      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440507",
+      "categories": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "898cb80b91e1",
+      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
+      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440506",
+      "categories": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "f68402e60b1b",
+      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
+      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440505",
+      "categories": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "b1d9e0288e44",
+      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
+      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440504",
+      "categories": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "e827d507ffac",
+      "headline": "Introduction to Business Plans",
+      "summary": "This course introduces participants to the concept and structure of business plans. It begins by outlining their general importance and uses, before moving on to divide them into six types according to the purpose for which they were…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440503",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "c04a8d63a5dc",
+      "headline": "Introduction to Business Plans",
+      "summary": "This course introduces participants to the concept and structure of business plans. It begins by outlining their general importance and uses, before moving on to divide them into six types according to the purpose for which they were…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-12",
+      "url": "https://www.intracen.org/node/440502",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
       "id": "76a21c41376b",
       "headline": "Barometer signals resilient goods trade through the end of 2026",
       "summary": "Global goods trade is expected to remain resilient through the fourth quarter of 2026 according to the WTO Goods Trade Barometer released on 11 December. Merchandise trade volumes should be supported by rising export orders, resurgent…",
@@ -47,54 +119,6 @@
       "sourceId": "wto-news",
       "publishedOn": "2026-12-11",
       "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "a89407a2fc56",
-      "headline": "Commercializing Botanical Products in the European Union",
-      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-11",
-      "url": "https://www.intracen.org/node/440483",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "9fb63b579906",
-      "headline": "Commercializing Botanical Products in the European Union",
-      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-11",
-      "url": "https://www.intracen.org/node/440482",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "ff8e8b159392",
-      "headline": "Commercializing Botanical Products in the European Union",
-      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-11",
-      "url": "https://www.intracen.org/node/440481",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "d76f3f7dcb6a",
-      "headline": "Commercializing Botanical Products in the European Union",
-      "summary": "As the largest economy in the world, the EU represents an attractive export market for producers of botanical products, whether in the medicinal, cosmetic or food categories. In this course, we will teach you how to successfully go…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-11",
-      "url": "https://www.intracen.org/node/440480",
       "categories": [
         "international-trade"
       ]
