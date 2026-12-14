@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-13",
-  "retrievedAt": "2026-12-13T19:19:35.599Z",
+  "retrievedOn": "2026-12-14",
+  "retrievedAt": "2026-12-14T21:19:01.733Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -39,6 +39,32 @@
     }
   ],
   "items": [
+    {
+      "id": "347249c8b1bc",
+      "headline": "New partnership to support cross-border trade for African SMEs",
+      "summary": "ICC and the Digital Cooperation Organization (DCO) have announced DCO's participation as a technical partner in TradeRoots Africa, an ICC Centre of Entrepreneurship initiative supporting African small- and medium-sized enterprises (SMEs)…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-14",
+      "url": "https://iccwbo.org/news-publications/news/new-partnership-to-support-cross-border-trade-for-african-smes/",
+      "categories": [
+        "customs",
+        "technology",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "63eb01673ed3",
+      "headline": "Principles and Model Clauses for International Investment Contracts adopted",
+      "summary": "The Executive Board of the International Chamber of Commerce (ICC) and the Governing Council of the International Institute for the Unification of Private Law (UNIDROIT) have adopted the UNIDROIT-ICC Principles and Model Clauses for…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-14",
+      "url": "https://iccwbo.org/news-publications/news/principles-and-model-clauses-for-international-investment-contracts-adopted/",
+      "categories": [
+        "international-trade"
+      ]
+    },
     {
       "id": "bdffc935aa20",
       "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
@@ -374,31 +400,6 @@
       "url": "https://iccwbo.org/news-publications/news/icc-convenes-asia-pacific-leaders-to-turn-trade-commitments-into-delivery/",
       "categories": [
         "technology",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "cdc1be190c04",
-      "headline": "ICC calls on COP31 ministers to take charge at critical juncture",
-      "summary": "With the COP31 discussions at a critical juncture, the International Chamber of Commerce has issued the following statement. The post ICC calls on COP31 ministers to take charge at critical juncture appeared first on ICC - International…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-20",
-      "url": "https://iccwbo.org/news-publications/news/icc-calls-on-cop31-ministers-to-take-charge-at-critical-juncture/",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "4f818759026e",
-      "headline": "ICC honours trade finance contributions",
-      "summary": "David Meynell and Gary Collyer have been named recipients of the inaugural ICC Wilbert Ward Trade Finance Excellence Award at the 2026 ICC Global Banking Commission Autumn Meeting. The post ICC honours trade finance contributions appeared…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-16",
-      "url": "https://iccwbo.org/news-publications/news/icc-honours-trade-finance-contributions/",
-      "categories": [
-        "trade-finance",
         "international-trade"
       ]
     },
