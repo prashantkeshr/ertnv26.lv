@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-14",
-  "retrievedAt": "2026-12-14T21:19:01.733Z",
+  "retrievedOn": "2026-12-16",
+  "retrievedAt": "2026-12-16T00:35:21.393Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "sourceId": "icc-news",
@@ -40,6 +40,20 @@
   ],
   "items": [
     {
+      "id": "a63febb7a3b9",
+      "headline": "ICC and HKMA sign agreement to establish global trade finance hub in Hong Kong",
+      "summary": "ICC and the Hong Kong Monetary Authority (HKMA) announced that they have jointly signed a bilateral agreement to deepen their collaboration on trade finance and reinforce Hong Kong’s role in shaping the future of global trade. The post…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-15",
+      "url": "https://iccwbo.org/news-publications/news/icc-and-hkma-sign-agreement-to-establish-global-trade-finance-hub-in-hong-kong/",
+      "categories": [
+        "agreements",
+        "trade-finance",
+        "international-trade"
+      ]
+    },
+    {
       "id": "347249c8b1bc",
       "headline": "New partnership to support cross-border trade for African SMEs",
       "summary": "ICC and the Digital Cooperation Organization (DCO) have announced DCO's participation as a technical partner in TradeRoots Africa, an ICC Centre of Entrepreneurship initiative supporting African small- and medium-sized enterprises (SMEs)…",
@@ -50,6 +64,18 @@
       "categories": [
         "customs",
         "technology",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "ba7828e136f1",
+      "headline": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
+      "summary": "Norway is committing NOK 20 million (approximately CHF 1.7 million) to the Standards and Trade Development Facility (STDF) for the period 2026-2030 through the Norwegian Agency for Development Cooperation (Norad). The multi-year funding…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-14",
+      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
+      "categories": [
         "international-trade"
       ]
     },
@@ -150,18 +176,6 @@
       ]
     },
     {
-      "id": "69d0c0428ffe",
-      "headline": "Commission will add two ship recycling facilities in India to the European List",
-      "summary": "Member States today backed the European Commission's proposal to add two ship recycling facilities in India to the European List of ship recycling facilities.",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-11",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815",
-      "categories": [
-        "maritime-shipping"
-      ]
-    },
-    {
       "id": "7daee4b6401b",
       "headline": "Making the EU CBAM work in practice: Business priorities for the first compliance cycle",
       "summary": "Under the EU's Carbon Border Adjustment Mechanism (CBAM), importers can pay two to four times more than their real emissions would justify, because too few accredited verifiers are in place to check the data. Drawing on business…",
@@ -172,6 +186,19 @@
       "categories": [
         "customs",
         "sustainability"
+      ]
+    },
+    {
+      "id": "ce565394553f",
+      "headline": "Members address WTO reform, ongoing negotiations at year-end General Council",
+      "summary": "WTO members reviewed progress on WTO reform and ongoing negotiations at the final General Council meeting of 2026, held on 11 and 14-15 December. Members broadly supported moving towards more focused, results-oriented reform discussions…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-11",
+      "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm",
+      "categories": [
+        "agreements",
+        "policy"
       ]
     },
     {
@@ -314,18 +341,6 @@
       ]
     },
     {
-      "id": "c195c5d954ee",
-      "headline": "Members exchange experiences on fossil fuel subsidy reform, discuss future work",
-      "summary": "WTO members participating in the Fossil Fuel Subsidy Reform (FFSR) initiative met on 3 December to exchange experiences on fossil fuel subsidy reform. At the meeting, Ecuador shared its experience with fuel pricing reforms, including its…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-03",
-      "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm",
-      "categories": [
-        "policy"
-      ]
-    },
-    {
       "id": "9ed931b83224",
       "headline": "The show must go on… but how?",
       "summary": "Live events depend on moving equipment across borders quickly. In this episode of Trading Thoughts, host Declan Daly, Chair of ICC's World ATA Carnet Council, talks to logistics expert Amanda Barlow about how the ATA Carnet system keeps…",
@@ -364,19 +379,6 @@
       ]
     },
     {
-      "id": "a6270c5e60cb",
-      "headline": "Services bodies discuss digital payments, LDC participation and trade trends",
-      "summary": "At meetings held from 30 November to 4 December, the WTO Council for Trade in Services and its subsidiary bodies advanced discussions on reinvigorating the Council's work and various issues related to services trade. These included…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-11-30",
-      "url": "https://www.wto.org/english/news_e/news26_e/serv_30nov26_578_e.htm",
-      "categories": [
-        "technology",
-        "international-trade"
-      ]
-    },
-    {
       "id": "b3393ebcc0c2",
       "headline": "Maritime trade stagnates amid geopolitical uncertainty",
       "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
@@ -387,19 +389,6 @@
       "categories": [
         "maritime-shipping",
         "sustainability",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "ac397091e8f9",
-      "headline": "ICC convenes Asia-Pacific leaders to turn trade commitments into delivery",
-      "summary": "ICC is advancing practical trade solutions across the Asia-Pacific, bringing together business leaders, chambers of commerce and international organisations. Focus is on implementing digital trade commitments across borders, strengthening…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-11-25",
-      "url": "https://iccwbo.org/news-publications/news/icc-convenes-asia-pacific-leaders-to-turn-trade-commitments-into-delivery/",
-      "categories": [
-        "technology",
         "international-trade"
       ]
     },
