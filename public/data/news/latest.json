@@ -1,6 +1,6 @@
 {
   "retrievedOn": "2026-12-16",
-  "retrievedAt": "2026-12-16T00:35:21.393Z",
+  "retrievedAt": "2026-12-16T15:30:48.949Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "sourceId": "icc-news",
@@ -39,6 +39,32 @@
     }
   ],
   "items": [
+    {
+      "id": "44a0d12b80c5",
+      "headline": "Trade Policy Review: United States of America",
+      "summary": "The sixteenth review of the trade policies and practices of the United States of America takes place on 16 and 18 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of the United…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-16",
+      "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
+      "categories": [
+        "policy",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "a42caedd2c3b",
+      "headline": "EU and India sign landmark Free Trade Agreement",
+      "summary": "Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India Leaders' meeting in Brussels, marking a major step forward for one of the EU's most important strategic partnerships.",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-15",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+      "categories": [
+        "agreements",
+        "international-trade"
+      ]
+    },
     {
       "id": "a63febb7a3b9",
       "headline": "ICC and HKMA sign agreement to establish global trade finance hub in Hong Kong",
@@ -312,19 +338,6 @@
       "publishedOn": "2026-12-07",
       "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "91766da384bd",
-      "headline": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
-      "summary": "WTO members concluded the second review of the Trade Facilitation Agreement (TFA) at a meeting of the Committee on Trade Facilitation on 4 December 2026. Members adopted 19 recommendations aimed at improving the implementation and…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-04",
-      "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-      "categories": [
-        "agreements",
         "international-trade"
       ]
     },
