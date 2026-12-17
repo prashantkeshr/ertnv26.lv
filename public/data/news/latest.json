@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-16",
-  "retrievedAt": "2026-12-16T15:30:48.949Z",
+  "retrievedOn": "2026-12-17",
+  "retrievedAt": "2026-12-17T11:07:40.062Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,14 +14,14 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 6
+      "items": 2
     },
     {
       "sourceId": "ec-trade-news",
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "sourceId": "icc-news",
@@ -40,6 +40,44 @@
   ],
   "items": [
     {
+      "id": "f29145b24aab",
+      "headline": "Questions and Answers on the 22nd package of sanctions against Russia",
+      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-17",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
+      "categories": [
+        "ports",
+        "policy"
+      ]
+    },
+    {
+      "id": "16162cf61de5",
+      "headline": "Unseen Founders Meet the World: COMEUP 2026 Wraps Up Its Three-Day Run",
+      "summary": "",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-17",
+      "url": "https://www.intracen.org/node/440554",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "1665a5dcab15",
+      "headline": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+      "summary": "European Commission Joint press release Brussels, 17 Dec 2026 Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the…",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-16",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+      "categories": [
+        "sustainability",
+        "international-trade"
+      ]
+    },
+    {
       "id": "44a0d12b80c5",
       "headline": "Trade Policy Review: United States of America",
       "summary": "The sixteenth review of the trade policies and practices of the United States of America takes place on 16 and 18 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of the United…",
@@ -49,19 +87,6 @@
       "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
       "categories": [
         "policy",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "a42caedd2c3b",
-      "headline": "EU and India sign landmark Free Trade Agreement",
-      "summary": "Today, the EU and India signed their historic free trade agreement (FTA) at the EU-India Leaders' meeting in Brussels, marking a major step forward for one of the EU's most important strategic partnerships.",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-15",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
-      "categories": [
-        "agreements",
         "international-trade"
       ]
     },
@@ -127,66 +152,6 @@
       "url": "https://www.intracen.org/node/440507",
       "categories": [
         "sustainability"
-      ]
-    },
-    {
-      "id": "898cb80b91e1",
-      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
-      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440506",
-      "categories": [
-        "sustainability"
-      ]
-    },
-    {
-      "id": "f68402e60b1b",
-      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
-      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440505",
-      "categories": [
-        "sustainability"
-      ]
-    },
-    {
-      "id": "b1d9e0288e44",
-      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
-      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440504",
-      "categories": [
-        "sustainability"
-      ]
-    },
-    {
-      "id": "e827d507ffac",
-      "headline": "Introduction to Business Plans",
-      "summary": "This course introduces participants to the concept and structure of business plans. It begins by outlining their general importance and uses, before moving on to divide them into six types according to the purpose for which they were…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440503",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "c04a8d63a5dc",
-      "headline": "Introduction to Business Plans",
-      "summary": "This course introduces participants to the concept and structure of business plans. It begins by outlining their general importance and uses, before moving on to divide them into six types according to the purpose for which they were…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440502",
-      "categories": [
-        "international-trade"
       ]
     },
     {
