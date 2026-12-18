@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-17",
-  "retrievedAt": "2026-12-17T11:07:40.062Z",
+  "retrievedOn": "2026-12-18",
+  "retrievedAt": "2026-12-18T10:41:16.350Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -40,6 +40,31 @@
   ],
   "items": [
     {
+      "id": "fb5ac27d5fe8",
+      "headline": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+      "summary": "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-18",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+      "categories": [
+        "agreements",
+        "international-trade"
+      ]
+    },
+    {
+      "id": "d39db1293fab",
+      "headline": "Panel to review additional duties imposed by the United States on products from Brazil",
+      "summary": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-17",
+      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
       "id": "f29145b24aab",
       "headline": "Questions and Answers on the 22nd package of sanctions against Russia",
       "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more...",
@@ -65,16 +90,15 @@
       ]
     },
     {
-      "id": "1665a5dcab15",
-      "headline": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-      "summary": "European Commission Joint press release Brussels, 17 Dec 2026 Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the…",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
+      "id": "cc55b274a794",
+      "headline": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
+      "summary": "The chair of the WTO Negotiating Group on Rules (NGR), Ambassador Leslie Ramsammy of Guyana, highlighted WTO members' continued high level of engagement and constructive contributions in the fisheries subsidies negotiations in 2026 and…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
       "publishedOn": "2026-12-16",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
+      "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
       "categories": [
-        "sustainability",
-        "international-trade"
+        "agreements"
       ]
     },
     {
@@ -244,18 +268,6 @@
       ]
     },
     {
-      "id": "8a69ba04b03d",
-      "headline": "Ceremony marks conclusion of 2026 edition for two WTO placement programmes",
-      "summary": "At a ceremony at WTO headquarters on 7 December, WTO Deputy Director-General Jean-Marie Paugam congratulated participants in the 2026 edition of two WTO placement programmes - the French Irish Mission Programme (FIMiP) and the Netherlands…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-07",
-      "url": "https://www.wto.org/english/news_e/news26_e/tech_07dec26_581_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
       "id": "561d44e82226",
       "headline": "Making trade defence instruments more predictable, proportionate, effective and workable for business",
       "summary": "This ICC policy paper sets out six ways to make trade remedy procedures more predictable, proportionate and faster, without weakening trade defence measures. The post Making trade defence instruments more predictable, proportionate…",
@@ -277,20 +289,6 @@
       "publishedOn": "2026-12-07",
       "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "f048360111cf",
-      "headline": "New online database showcases policies supporting women in digital trade",
-      "summary": "On 7 December, members of the WTO's Informal Working Group on Trade and Gender (IWG) and the Informal Working Group on Micro, Small and Medium-sized Enterprises (MSMEs) launched a new compendium bringing together policies supporting women…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-07",
-      "url": "https://www.wto.org/english/news_e/news26_e/women_07dec26_580_e.htm",
-      "categories": [
-        "technology",
-        "policy",
         "international-trade"
       ]
     },
