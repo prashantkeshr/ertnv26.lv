@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-18",
-  "retrievedAt": "2026-12-18T10:41:16.350Z",
+  "retrievedOn": "2026-12-19",
+  "retrievedAt": "2026-12-19T10:12:42.656Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -53,6 +53,19 @@
       ]
     },
     {
+      "id": "2c230a6af0ab",
+      "headline": "Commission updates EU steel tariff quota distribution",
+      "summary": "The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-17",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "categories": [
+        "tariffs",
+        "international-trade"
+      ]
+    },
+    {
       "id": "d39db1293fab",
       "headline": "Panel to review additional duties imposed by the United States on products from Brazil",
       "summary": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investigations by the…",
@@ -62,19 +75,6 @@
       "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
       "categories": [
         "international-trade"
-      ]
-    },
-    {
-      "id": "f29145b24aab",
-      "headline": "Questions and Answers on the 22nd package of sanctions against Russia",
-      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-17",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
-      "categories": [
-        "ports",
-        "policy"
       ]
     },
     {
