@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-20",
-  "retrievedAt": "2026-12-20T10:16:33.045Z",
+  "retrievedOn": "2026-12-21",
+  "retrievedAt": "2026-12-21T12:06:13.807Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "sourceId": "icc-news",
@@ -39,6 +39,30 @@
     }
   ],
   "items": [
+    {
+      "id": "c361dbeaab13",
+      "headline": "Small markets, big competition lessons?",
+      "summary": "Think small economies are smaller versions of large economies? Then think again! In this episode of Trading Thoughts, John Oxenham, Director at Primary International, is joined by Johanne Peyre, President of the French Polynesian…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-21",
+      "url": "https://iccwbo.org/news-publications/podcast/small-markets-big-competition-lessons/",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "075c14eb2e17",
+      "headline": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
+      "summary": "The European Commission has approved, under EU State aid rules, France's plans to compensate La Poste for its universal postal service obligation, its territorial presence mission and its press transport and distribution mission over the…",
+      "publisherName": "European Commission",
+      "sourceId": "ec-trade-news",
+      "publishedOn": "2026-12-20",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+      "categories": [
+        "logistics"
+      ]
+    },
     {
       "id": "8d467d8e79ba",
       "headline": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
@@ -350,19 +374,6 @@
       "publishedOn": "2026-12-02",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "770d4b3f9876",
-      "headline": "DSI announces membership in advisory boards formed to address interoperability challenges",
-      "summary": "The ICC Digital Standards Initiative (DSI) has named the members of its industry, standards and technology advisory boards, established to address the growing fragmentation in digital trade and to deliver interoperability at scale more…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-12-01",
-      "url": "https://iccwbo.org/news-publications/news/icc-dsi-announces-membership-across-advisory-boards-formed-to-address-interoperability-challenges/",
-      "categories": [
-        "technology",
         "international-trade"
       ]
     },
