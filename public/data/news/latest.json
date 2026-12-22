@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-21",
-  "retrievedAt": "2026-12-21T12:06:13.807Z",
+  "retrievedOn": "2026-12-22",
+  "retrievedAt": "2026-12-22T11:52:27.022Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -21,7 +21,7 @@
       "publisherName": "European Commission",
       "feedUrl": "https://ec.europa.eu/commission/presscorner/api/rss?language=en&topic=trade",
       "ok": true,
-      "items": 4
+      "items": 0
     },
     {
       "sourceId": "icc-news",
@@ -40,6 +40,30 @@
   ],
   "items": [
     {
+      "id": "c589bda35684",
+      "headline": "ICC response to caretaker UN Secretary General appointment",
+      "summary": "Following the decision of the United Nations Security Council to recommend the appointment of a Caretaker Secretary General, the International Chamber of Commerce has issued the following statement. The post ICC response to caretaker UN…",
+      "publisherName": "International Chamber of Commerce",
+      "sourceId": "icc-news",
+      "publishedOn": "2026-12-22",
+      "url": "https://iccwbo.org/news-publications/news/icc-response-to-caretaker-un-secretary-general-appointment/",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "0b582beb1bfa",
+      "headline": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+      "summary": "The Republic of Korea has contributed just under CHF 61,500 to the WTO to help build trade capacity in developing economies and least-developed countries (LDCs). The contribution consists of CHF 32,902 to the Global Trust Fund and CHF…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-22",
+      "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
       "id": "c361dbeaab13",
       "headline": "Small markets, big competition lessons?",
       "summary": "Think small economies are smaller versions of large economies? Then think again! In this episode of Trading Thoughts, John Oxenham, Director at Primary International, is joined by Johanne Peyre, President of the French Polynesian…",
@@ -52,52 +76,26 @@
       ]
     },
     {
-      "id": "075c14eb2e17",
-      "headline": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
-      "summary": "The European Commission has approved, under EU State aid rules, France's plans to compensate La Poste for its universal postal service obligation, its territorial presence mission and its press transport and distribution mission over the…",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-20",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+      "id": "600471681db3",
+      "headline": "WTO and OECD issue updated reference bilateral dataset on trade in services",
+      "summary": "The WTO and the Organisation for Economic Co-operation and Development (OECD) have released updated data on bilateral trade in services, covering over 200 economies from 2005 to 2025. The Balanced Trade in Services (BaTIS) dataset…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-21",
+      "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
       "categories": [
-        "logistics"
-      ]
-    },
-    {
-      "id": "8d467d8e79ba",
-      "headline": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
-      "summary": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters. They threaten freedom of navigation and European security. Europe s...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-19",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
-      "categories": [
-        "maritime-shipping"
-      ]
-    },
-    {
-      "id": "fb5ac27d5fe8",
-      "headline": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
-      "summary": "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-18",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
-      "categories": [
-        "agreements",
         "international-trade"
       ]
     },
     {
-      "id": "2c230a6af0ab",
-      "headline": "Commission updates EU steel tariff quota distribution",
-      "summary": "The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
-      "publisherName": "European Commission",
-      "sourceId": "ec-trade-news",
-      "publishedOn": "2026-12-17",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+      "id": "d7eda1b7c88a",
+      "headline": "France gives EUR 2.1 million to build trade capacity in developing economies, LDCs",
+      "summary": "The government of France has provided an instalment in 2026 of CHF 1.9 million (approximately EUR 2.1 million) to further support technical assistance and capacity-building programmes for developing economies and least-developed countries…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-18",
+      "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm",
       "categories": [
-        "tariffs",
         "international-trade"
       ]
     },
@@ -291,19 +289,6 @@
       ]
     },
     {
-      "id": "3cca0a508443",
-      "headline": "Trade Policy Review: European Union",
-      "summary": "The sixteenth review of the trade policies and practices of the European Union takes place on 8 and 10 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the European Union.",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-08",
-      "url": "https://www.wto.org/english/tratop_e/tpr_e/tpr_eec_08dec26_e.htm",
-      "categories": [
-        "policy",
-        "international-trade"
-      ]
-    },
-    {
       "id": "561d44e82226",
       "headline": "Making trade defence instruments more predictable, proportionate, effective and workable for business",
       "summary": "This ICC policy paper sets out six ways to make trade remedy procedures more predictable, proportionate and faster, without weakening trade defence measures. The post Making trade defence instruments more predictable, proportionate…",
@@ -317,30 +302,6 @@
       ]
     },
     {
-      "id": "baecc288cd66",
-      "headline": "MSME Group sees expansion, discusses entrepreneurship, ongoing support for small traders",
-      "summary": "The Informal Working Group on Micro, Small and Medium-sized Enterprises (MSMEs) on 7 December welcomed Panama, Suriname and Thailand as new participants in the initiative, bringing the total number of co-sponsors to 109. Members continued…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-07",
-      "url": "https://www.wto.org/english/news_e/news26_e/igmsm_07dec26_579_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "361036d06092",
-      "headline": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
-      "summary": "Director-General Ngozi Okonjo-Iweala praised the ten participants in the 2026 Young Professionals Programme (YPP) for their remarkable contribution to the work of the WTO at a ceremony held on 7 December marking the conclusion of this…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-07",
-      "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
-      "categories": [
-        "international-trade"
-      ]
-    },
-    {
       "id": "f2ccf063c00c",
       "headline": "ICC Open Market Index 2026: Trade openness in the G20 and selected economies",
       "summary": "The ICC Open Market Index 2026 measures how open economies are to international trade and investment. The G20+ edition covers 29 economies accounting for almost 90% of global GDP, alongside adapted profiles of four African economies. The…",
@@ -349,19 +310,6 @@
       "publishedOn": "2026-12-03",
       "url": "https://iccwbo.org/news-publications/report/icc-open-market-index-2026-trade-openness-in-g20-and-selected-economies/",
       "categories": [
-        "international-trade"
-      ]
-    },
-    {
-      "id": "9ed931b83224",
-      "headline": "The show must go on… but how?",
-      "summary": "Live events depend on moving equipment across borders quickly. In this episode of Trading Thoughts, host Declan Daly, Chair of ICC's World ATA Carnet Council, talks to logistics expert Amanda Barlow about how the ATA Carnet system keeps…",
-      "publisherName": "International Chamber of Commerce",
-      "sourceId": "icc-news",
-      "publishedOn": "2026-12-02",
-      "url": "https://iccwbo.org/news-publications/podcast/the-show-must-go-on-but-how/",
-      "categories": [
-        "logistics",
         "international-trade"
       ]
     },
