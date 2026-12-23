@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-22",
-  "retrievedAt": "2026-12-22T11:52:27.022Z",
+  "retrievedOn": "2026-12-23",
+  "retrievedAt": "2026-12-23T11:41:15.532Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "sourceId": "ec-trade-news",
@@ -61,6 +61,18 @@
       "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
       "categories": [
         "international-trade"
+      ]
+    },
+    {
+      "id": "9b53fbf0aff0",
+      "headline": "Services domestic regulation disciplines enter into force for the Philippines",
+      "summary": "On 22 December, the WTO disciplines on services domestic regulation took legal effect for the Philippines following the completion of a certification procedure concerning improvements to the Philippines' Schedule of Specific Commitments…",
+      "publisherName": "World Trade Organization",
+      "sourceId": "wto-news",
+      "publishedOn": "2026-12-22",
+      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
+      "categories": [
+        "policy"
       ]
     },
     {
@@ -201,18 +213,6 @@
       ]
     },
     {
-      "id": "bdffc935aa20",
-      "headline": "Developing Sustainable Business Models for Business Support Organizations (BSOs)",
-      "summary": "This course provides techniques to enable Business Support Organizations (BSOs) improve the sustainability, relevance and effectiveness of the services they provide to their beneficiaries by using the business model and business planning…",
-      "publisherName": "International Trade Centre",
-      "sourceId": "itc-news",
-      "publishedOn": "2026-12-12",
-      "url": "https://www.intracen.org/node/440507",
-      "categories": [
-        "sustainability"
-      ]
-    },
-    {
       "id": "76a21c41376b",
       "headline": "Barometer signals resilient goods trade through the end of 2026",
       "summary": "Global goods trade is expected to remain resilient through the fourth quarter of 2026 according to the WTO Goods Trade Barometer released on 11 December. Merchandise trade volumes should be supported by rising export orders, resurgent…",
@@ -261,18 +261,6 @@
       "categories": [
         "maritime-shipping",
         "trade-finance",
-        "international-trade"
-      ]
-    },
-    {
-      "id": "2d0e799a5a5b",
-      "headline": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
-      "summary": "A new web portal has been launched by the WTO Secretariat to bring together annual compilations of key WTO decisions and reports. Published under the title of Basic Instruments and Selected Documents (BISD), each publication reproduces in…",
-      "publisherName": "World Trade Organization",
-      "sourceId": "wto-news",
-      "publishedOn": "2026-12-10",
-      "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
-      "categories": [
         "international-trade"
       ]
     },
