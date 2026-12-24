@@ -1,6 +1,6 @@
 {
-  "retrievedOn": "2026-12-23",
-  "retrievedAt": "2026-12-23T11:41:15.532Z",
+  "retrievedOn": "2026-12-24",
+  "retrievedAt": "2026-12-24T11:46:21.825Z",
   "feeds": [
     {
       "sourceId": "wto-news",
@@ -14,7 +14,7 @@
       "publisherName": "International Trade Centre",
       "feedUrl": "https://www.intracen.org/rss.xml",
       "ok": true,
-      "items": 1
+      "items": 3
     },
     {
       "sourceId": "ec-trade-news",
@@ -39,6 +39,30 @@
     }
   ],
   "items": [
+    {
+      "id": "5d87d0fc902c",
+      "headline": "Financing Trade in Services",
+      "summary": "Focusing on situations of developing and least-developed countries, this course introduces the particularities of service exporters, their financial needs at various stages of growth, as well as the various obstacles which they face in…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-23",
+      "url": "https://www.intracen.org/node/440614",
+      "categories": [
+        "international-trade"
+      ]
+    },
+    {
+      "id": "7f8a4441aa41",
+      "headline": "Financing Trade in Services",
+      "summary": "Focusing on situations of developing and least-developed countries, this course introduces the particularities of service exporters, their financial needs at various stages of growth, as well as the various obstacles which they face in…",
+      "publisherName": "International Trade Centre",
+      "sourceId": "itc-news",
+      "publishedOn": "2026-12-23",
+      "url": "https://www.intracen.org/node/440613",
+      "categories": [
+        "international-trade"
+      ]
+    },
     {
       "id": "c589bda35684",
       "headline": "ICC response to caretaker UN Secretary General appointment",
