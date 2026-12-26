@@ -21,7 +21,7 @@ export function VideoShelf({ topics, limit = 3 }: { topics?: VideoTopic[]; limit
   const firstPerChannel = matching.filter((v, i, all) => all.findIndex((x) => x.channel === v.channel) === i);
   const shown = [...firstPerChannel, ...matching.filter((v) => !firstPerChannel.includes(v))].slice(0, limit);
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {shown.map((v, i) => (
         <li key={v.id}>
           <Reveal delay={i * 80} className="h-full">

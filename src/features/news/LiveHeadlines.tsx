@@ -3,11 +3,12 @@ import { Newspaper, RefreshCw } from 'lucide-react';
 import { Badge } from '@/components/common/StatusBadge';
 import { ErrorState, Skeleton } from '@/components/feedback/states';
 import { Button } from '@/components/common/primitives';
-import { useAsync } from '@/hooks/useAsync';
+import { useAsync, useDataset } from '@/hooks/useAsync';
 import { useI18n } from '@/i18n';
 import { describeApiError } from '@/services/api/errors';
 import { isSearchable, searchHeadlines } from '@/services/api/providers/gdelt';
 import { formatDate } from '@/utils/format';
+import { matchSnapshot } from './matchSnapshot';
 
 export function LiveHeadlines({ query, compact }: { query: string; compact?: boolean }) {
   const { locale } = useI18n();
@@ -31,7 +32,12 @@ export function LiveHeadlines({ query, compact }: { query: string; compact?: boo
     );
   }
   if (state.status === 'error') {
-    return <ErrorState title="Live headlines are unavailable" description={describeApiError(state.error)} onRetry={state.reload} />;
+    return (
+      <div className="space-y-4">
+        <ErrorState title="Live headlines are unavailable" description={describeApiError(state.error)} onRetry={state.reload} />
+        <StoredHeadlines query={q} />
+      </div>
+    );
   }
   const { data, stale, fetchedAt } = state.data;
   if (data.length === 0) {
@@ -68,6 +74,33 @@ export function LiveHeadlines({ query, compact }: { query: string; compact?: boo
         <RefreshCw aria-hidden="true" className="size-4" />
         Refresh
       </Button>
+    </div>
+  );
+}
+
+/** Matches from the daily snapshot of official publishers; renders nothing when there are none. */
+function StoredHeadlines({ query }: { query: string }) {
+  const { locale } = useI18n();
+  const news = useDataset('news');
+  if (news.status !== 'ready') return null;
+  const matches = matchSnapshot(news.data.items, query);
+  if (matches.length === 0) return null;
+  return (
+    <div>
+      <p className="text-xs text-muted">Matches from official publishers, saved {formatDate(news.data.retrievedOn, locale)}:</p>
+      <ul className="mt-2 divide-y divide-line">
+        {matches.map((m) => (
+          <li key={m.id} className="py-3 first:pt-0">
+            <a href={m.url} target="_blank" rel="noopener noreferrer" className="text-sm leading-snug font-semibold text-heading hover:text-link">
+              {m.headline}
+              <span className="sr-only"> (opens {m.publisherName} in a new tab)</span>
+            </a>
+            <p className="mt-1 text-xs text-muted">
+              {m.publisherName} · <time dateTime={m.publishedOn}>{formatDate(m.publishedOn, locale)}</time>
+            </p>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

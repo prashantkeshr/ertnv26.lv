@@ -875,3 +875,20 @@ test.describe('mobile navigation', () => {
     }
   });
 });
+
+test('pages do not scroll sideways on a narrow phone', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  for (const path of ['/', '/countries/IN', '/countries/DE']) {
+    await page.goto(path);
+    await expect(page.getByRole('button', { name: /Play video/ }).first()).toBeAttached();
+    const extra = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(extra, path).toBeLessThanOrEqual(0);
+  }
+});
+
+test('search shows stored official headlines when the live news service fails', async ({ page }) => {
+  await page.route('https://api.gdeltproject.org/**', (route) => route.fulfill({ status: 429, headers: { 'access-control-allow-origin': '*' } }));
+  await page.goto('/search?q=trade');
+  await expect(page.getByText('Live headlines are unavailable')).toBeVisible({ timeout: 20_000 });
+  await expect(page.getByText(/Matches from official publishers/)).toBeVisible();
+});

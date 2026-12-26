@@ -3,6 +3,7 @@
  * result in public/data/sources/link-status.json (shown in the Data Reliability Centre).
  *
  *   npm run data:links            — check and write the status file
+ *   npm run data:links -- --strict — also exit non-zero if a link is unreachable
  *   npm run data:links -- --apply — also stamp verification.lastChecked on records whose
  *                                   official website responded, and flag the rest for review
  *
@@ -105,5 +106,5 @@ if (APPLY) {
   console.log('Applied link-check results to organization and authority records.');
 }
 
-// Unreachable links are reported, not fatal: official sites are sometimes down or block bots.
-process.exit(0);
+// Official sites are sometimes down or block bots, so failures only fail the run with --strict (used by the weekly job).
+process.exit(process.argv.includes('--strict') && failed.length ? 1 : 0);

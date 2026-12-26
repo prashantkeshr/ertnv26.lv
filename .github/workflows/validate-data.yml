@@ -24,11 +24,14 @@ jobs:
         run: npm run data:build
       - name: Schema, duplicate and reference checks
         run: npm run data:validate
-      - name: Official link check (report only)
-        run: npm run data:links
-      - name: Re-verify listed videos (report only)
-        run: npm run data:videos
+      # Both checks fail the run on a problem, so GitHub sends a notification.
+      - name: Official link check
+        run: npm run data:links -- --strict
+      - name: Re-verify listed videos
+        if: ${{ !cancelled() }}
+        run: npm run data:videos -- --strict
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
           name: link-status
           path: public/data/sources/link-status.json

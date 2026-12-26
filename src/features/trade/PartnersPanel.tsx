@@ -88,7 +88,7 @@ export function PartnersPanel({ country, allCountries }: { country: Country; all
         </p>
       </div>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[1.25fr_1fr]">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[1.25fr_1fr]">
         <section aria-labelledby={`partners-${flow}`} className="rounded-2xl border border-line bg-surface p-5">
           <h3 id={`partners-${flow}`} className="text-base font-bold">
             Top {flow === 'exports' ? 'destinations' : 'sources'}

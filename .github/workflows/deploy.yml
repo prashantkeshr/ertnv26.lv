@@ -32,6 +32,8 @@ jobs:
       # "build" runs typecheck, vite build, static page generation, pre-rendering and the SEO checks.
       - name: Build
         run: npm run build
+      - name: Browser tests
+        run: npm run test:e2e
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
